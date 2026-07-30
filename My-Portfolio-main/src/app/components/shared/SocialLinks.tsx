@@ -1,0 +1,35 @@
+import Link from 'next/link'
+import { 
+  FaGithub, 
+  FaLinkedin, 
+  FaTwitter, 
+  FaInstagram,
+  FaYoutube,
+  FaDev 
+} from 'react-icons/fa'
+import { SiLeetcode } from 'react-icons/si'
+
+const socialLinks = [
+  { name: 'GitHub', icon: FaGithub, url: 'https://github.com/Preethamraj-01', color: 'hover:text-gray-900' },
+  { name: 'LinkedIn', icon: FaLinkedin, url: 'https://www.linkedin.com/in/g-r-preetham-212097225/', color: 'hover:text-blue-600' },
+  { name: 'LeetCode', icon: SiLeetcode, url: 'https://leetcode.com/u/Preethamraj__01/', color: 'hover:text-orange-600' },
+]
+
+export default function SocialLinks() {
+  return (
+    <div className="flex gap-4">
+      {socialLinks.map((link) => (
+        <Link
+          key={link.name}
+          href={link.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={`text-gray-600 dark:text-gray-400 ${link.color} transition-colors hover:scale-110 transform duration-200`}
+          aria-label={link.name}
+        >
+          <link.icon className="w-10 h-10" />
+        </Link>
+      ))}
+    </div>
+  )
+}

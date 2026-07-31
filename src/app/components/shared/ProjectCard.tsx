@@ -23,7 +23,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
   
   return (
     <Card
-      className={`overflow-hidden group ${!project.liveUrl ? 'cursor-default' : 'cursor-pointer'}`}
+      className={`overflow-hidden group h-full flex flex-col justify-between ${!project.liveUrl ? 'cursor-default' : 'cursor-pointer'}`}
       padding="none"
     >
       <div 

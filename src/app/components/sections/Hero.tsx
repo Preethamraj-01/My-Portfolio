@@ -118,7 +118,7 @@ export default function Hero() {
 
             <div className="mt-8 mb-6">
               <a
-                href="https://drive.google.com/file/d/1oW_MyVdxYI5d7p4PL3UZ09r_O_WRai1t/view?usp=sharing"
+                href="https://drive.google.com/file/d/1pgg6sx_w5BXZDJzPWzJHGG1ncLysLc4a/view?usp=drivesdk"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Download resume"
@@ -165,7 +165,7 @@ function FlipCard() {
         {/* front */}
         <div className="absolute inset-0 backface-hidden">
           <Image
-            src="/images/image9.jpeg"
+            src="/images/profile_img.png"
             alt="Profile"
             fill
             className="object-cover rounded-2xl shadow-2xl"
@@ -192,7 +192,7 @@ function FlipCard() {
                 <FaCheckCircle className="text-blue-600 text-2xl" />
                 <div>
                   <div className="text-sm text-gray-600 dark:text-gray-300">Availability</div>
-                  <div className="text-base font-semibold">60 days</div>
+                  <div className="text-base font-semibold">30 days</div>
                 </div>
               </div>
               <div className="ml-2">
@@ -211,7 +211,7 @@ function FlipCard() {
               <FaEnvelope className="text-blue-600 text-2xl" />
               <div>
                 <div className="text-sm text-gray-600 dark:text-gray-300">Email</div>
-                <div className="text-base font-semibold">grpreetha,632@gmail.com</div>
+                <div className="text-base font-semibold">grpreetham632@gmail.com</div>
               </div>
             </div>
 

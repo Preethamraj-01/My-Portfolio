@@ -12,25 +12,25 @@ export async function POST(request: Request) {
       )
     }
 
+    const smtpPort = Number(process.env.SMTP_PORT) || 587
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST || 'smtp.gmail.com',
-      port: Number(process.env.SMTP_PORT) || 587,
-      secure: false,
+      port: smtpPort,
+      secure: smtpPort === 465 || process.env.SMTP_SECURE === 'true',
       auth: {
         user: process.env.EMAIL_USER,
         pass: process.env.EMAIL_PASS,
       },
     })
 
-    // deliver messages to the configured recipient (fall back to SMTP user)
-    const recipient = process.env.CONTACT_RECIPIENT || process.env.EMAIL_USER
+    const recipient = email
     if (!recipient) {
-      throw new Error('CONTACT_RECIPIENT or EMAIL_USER is not defined in environment')
+      throw new Error('Email is required to deliver the message')
     }
 
     await transporter.sendMail({
-      from: email,              // visitor’s address
-      to: recipient,            // always the same as the SMTP user
+      from: process.env.EMAIL_USER,
+      to: recipient,
       subject: `Portfolio Contact: ${name}`,
       replyTo: email,
       html: `

@@ -11,7 +11,7 @@ import { SiLeetcode } from 'react-icons/si'
 
 const socialLinks = [
   { name: 'GitHub', icon: FaGithub, url: 'https://github.com/Preethamraj-01', color: 'hover:text-gray-900' },
-  { name: 'LinkedIn', icon: FaLinkedin, url: 'https://www.linkedin.com/in/hemanth-kumar-g-s-8106b6390', color: 'hover:text-blue-600' },
+  { name: 'LinkedIn', icon: FaLinkedin, url: 'https://www.linkedin.com/in/g-r-preetham-212097225/', color: 'hover:text-blue-600' },
   { name: 'LeetCode', icon: SiLeetcode, url: 'https://leetcode.com/u/Preethamraj__01/', color: 'hover:text-orange-600' },
 ]
 
